@@ -1,0 +1,13 @@
+Compartments: {S,E,I,R}
+Initial conditions:
+S(0)=99
+E(0)=0
+I(0)=1
+R(0)=0
+Equations:
+dS <- -0.001*S*I + 0.2*R
+dE <- -0.2*E + 0.001*S*I
+dI <- -0.04*I + 0.2*E
+dR <- -0.2*R + 0.04*I
+horizon: 1000
+time step: 0.1
